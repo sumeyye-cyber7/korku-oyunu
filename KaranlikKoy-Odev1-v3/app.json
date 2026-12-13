@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "Karanl\u0131k K\u00f6y: Cin Gecesi",
+    "slug": "karanlik-koy-cin-gecesi",
+    "version": "1.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#05070d",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#05070d"
+    }
+  }
+}
